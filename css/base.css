@@ -1,0 +1,17 @@
+body{
+    font-family: "Inter", sans-serif;;
+    color:#222;
+    line-height:1.6;
+    background:#ffffff;
+}
+
+.container{
+    width:1200px;
+    margin:0 auto;
+}
+
+.clearfix::after{
+    content:"";
+    display:block;
+    clear:both;
+}
